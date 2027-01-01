@@ -1,0 +1,18 @@
+# Python / Desktop
+desktop/.venv/
+desktop/models/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/
+
+# Packaged binaries (distributed via GitHub Releases)
+*.apk
+*.zip
